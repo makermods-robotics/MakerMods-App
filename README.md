@@ -2,6 +2,8 @@
 
 Web UI for LeRobot SO101 bimanual robot arms — teleoperation, calibration, and data recording. The UI wraps lerobot CLI commands and does not modify the lerobot codebase.
 
+[SO-101 kits and ordering](https://www.makermods.ai/so101-buy) · [macOS installation guide](./INSTALLATION.md) · [MakerMods Lab](https://github.com/makermods-robotics/makermodslab) · [Discord](https://discord.gg/HpXj3ynhhF)
+
 <div align="center">
   <img src="assets/gui_github.gif" alt="MakerMods LeRobot UI" width="80%"/>
 </div>
